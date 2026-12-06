@@ -1,0 +1,9 @@
+submission/
+├── user-service/
+│   └── Dockerfile
+├── product-service/
+│   └── Dockerfile
+├── gateway-service/
+│   └── Dockerfile
+├── docker-compose.yml
+└── README.md
